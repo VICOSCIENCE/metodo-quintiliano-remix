@@ -14,7 +14,7 @@ El método Quintiliano-Remix, busca ofrecer un marco sistematizable para la admi
 Y agrega una extra
 - Cuánto (quad): Cuantifica la o las cantidades de elementos o recursos involucrados.
 
-Además plantea que para definir el qué de forma veloz y completa, se deben usar los elementos de la creatividad propuestos por de [Kirby Ferguson](https://en.wikipedia.org/wiki/Kirby_Ferguson) en [Everithing is a Remix](https://www.youtube.com/watch?v=wq5D43qAsVg)
+Además plantea que para definir el qué de forma veloz y completa, se deben usar los elementos de la creatividad propuestos por [Kirby Ferguson](https://en.wikipedia.org/wiki/Kirby_Ferguson) en [Everithing is a Remix](https://www.youtube.com/watch?v=wq5D43qAsVg)
 - Copiar
 - Modificar
 - Combinar
@@ -48,7 +48,7 @@ En la carpeta [docs](docs/es), por ahora solo en español, podrás encontrar una
 Este método fue inventado y perfeccionado por Cristián Aguirre durante los años en los que trabajó en la industria de los videojuegos, en la actualidad es la forma en que en su empresa, [VICO SCIENCE](https://vicoscience.com/), se administran las ideas y creatividad.
 
 ## Licencia
-El mundo contemporaneo plantea demasiados desafíos como para darse el lujo de desperdiciar ideas. Las oganizaciones de todo tipo, más que nunca antes en la hitoria de nuestra especie necesitan abrazar la creatividad de quienes las integran.
+El mundo contemporaneo plantea demasiados desafíos como para darse el lujo de desperdiciar ideas. Las oganizaciones de todo tipo, más que nunca antes en la historia de nuestra especie necesitan abrazar la creatividad de quienes las integran.
 "Esta metodología se distribuye bajo una licencia Creative Commons Atribución 4.0 Internacional (CC BY-NC-SA 4.0). Para ver una copia de esta licencia, visita https://creativecommons.org/licenses/by-nc-sa/4.0/."
 
 [![Licencia Creative Commons](cc_by_nc_sa.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
